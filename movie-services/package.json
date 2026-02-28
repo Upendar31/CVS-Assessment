@@ -1,0 +1,20 @@
+{
+    "name": "movie-api",
+    "version": "1.0.0",
+    "description": "Movie API built on SQLite databases",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "test": "jest --verbose --forceExit --detectOpenHandles"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.7",
+        "express": "^4.21.2",
+        "sequelize": "^6.37.6",
+        "sqlite3": "^5.1.7"
+    },
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "supertest": "^6.3.4"
+    }
+}
